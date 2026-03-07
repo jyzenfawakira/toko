@@ -7,7 +7,7 @@ pesanan
 - 
 Relasi nya itu adalah 1 pelanggan dapat memiliki beberapa pesanan.
 
-1. *Membuat Database*
+1. **Membuat Database**
  <img width="597" height="145" alt="Screenshot 2026-03-05 134946" src="https://github.com/user-attachments/assets/807b12b3-8995-4315-8762-f798b9638c55" />
  
 Fungsi Database Toko ini dibuat yaitu untuk menyimpan data pelanggan dan pesanan.
@@ -92,4 +92,28 @@ Hasil:
 
 Fungsi dari LEFT JOIN adalah menggabungkan dua tabel dengan mengambil seluruh data dari tabel kiri (tabel pertama) dan data yang cocok dari tabel kanan (tabel kedua).
 
+Jika pelanggan tidak memiliki pesanan, maka produk atau hasilnya akan bernilai NULL.
+
+5. **Right Join**
+<img width="954" height="259" alt="Screenshot 2026-03-05 142112" src="https://github.com/user-attachments/assets/b4f8d588-7d62-4752-868e-a90231faed75" />
+
+Query:
+
+select pelanggan.nama,  pesanan.produk
+
+from pelanggan
+
+RIGHT JOIN pesanan
+
+ON pelanggan.id_pelanggan = pesanan.id_pelanggan;
+
+Hasil:
+
+| nama | produk     |
+| ---- | ---------- |
+| andi | laptop     |
+| budi | smartphone |
+| andi | headset    |
+
+Fungsi RIGHT JOIN yaitu adalah untuk mengambil seluruh baris dari tabel kanan dan baris yang cocok dari tabel kiri
 
