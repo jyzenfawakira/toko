@@ -51,9 +51,9 @@ Struktur Tabel:
 
 Query:
 
-SELECT pelanggan.nama,   pesanan.produk
+select pelanggan.nama,   pesanan.produk
 
-FROM pelanggan
+from pelanggan
 
 INNER JOIN pesanan
 
@@ -66,3 +66,30 @@ Hasil:
 | andi | laptop     |
 | budi | smartphone |
 | andi | headset    |
+
+Fungsi dari INNER JOIN ini yaitu mengambil dan menggabungkan data dari dua tabel yang memilikki kecocokan.
+
+4. **LEFT JOIN**
+<img width="948" height="287" alt="Screenshot 2026-03-05 142056" src="https://github.com/user-attachments/assets/ab83ffdb-939b-48dd-ab0d-97ed4bda1e0b" />
+
+Query:
+select pelanggan.nama,  pesanan.produk
+
+from pelanggan
+
+LEFT JOIN pesanan
+
+ON pelanggan.id_pelanggan = pesanan.id_pelanggan;
+
+Hasil:
+
+| nama | produk     |
+| ---- | ---------- |
+| andi | laptop     |
+| budi | smartphone |
+| andi | headset    |
+| sari | NULL       |
+
+Fungsi dari LEFT JOIN adalah menggabungkan dua tabel dengan mengambil seluruh data dari tabel kiri (tabel pertama) dan data yang cocok dari tabel kanan (tabel kedua).
+
+
