@@ -115,5 +115,5 @@ Hasil:
 | budi | smartphone |
 | andi | headset    |
 
-Fungsi RIGHT JOIN yaitu adalah untuk mengambil seluruh baris dari tabel kanan dan baris yang cocok dari tabel kiri
+Fungsi RIGHT JOIN yaitu adalah untuk mengambil seluruh baris dari tabel kanan dan baris yang cocok dari tabel kiri.
 
