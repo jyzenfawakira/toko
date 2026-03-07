@@ -24,3 +24,6 @@ Struktur tabel:
 | ------------ | --------- | -------------- |
 | id_pelanggan | INT       | Primary key    |
 | nama         | VARCHAR   | Nama pelanggan |
+
+3. *Inner Join*
+<img width="939" height="254" alt="Screenshot 2026-03-05 144134" src="https://github.com/user-attachments/assets/47b09e7a-0e38-4cac-9621-9bb359369b70" />
